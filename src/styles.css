@@ -1,3 +1,8 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'tailwindcss';
 
-@import "tailwindcss";
+@theme {
+  --color-blackColor: #1a1a1a;
+  --color-whiteColor: #fafafa;
+  --color-lightGrayColor: #e8e8e8;
+  --color-blueColor: #120D4A;
+}

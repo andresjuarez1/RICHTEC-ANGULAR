@@ -1,0 +1,33 @@
+<nav class="fixed top-0 left-0 right-0 z-50 mt-2 lg:mt-4 text-whiteColor">
+  <div class="px-4 md:px-8 lg:px-14 xl:px-20 py-4 flex justify-between items-center text-lg">
+    <a href="/">
+      <img src="/assets/images/navbar/logo.png" alt="Logo" class="h-4 object-contain" />
+    </a>
+
+    <div class="hidden md:flex gap-6 xl:gap-12">
+      <a class="hover:font-semibold w-[100px]" href="/">Nosotros</a>
+      <a class="hover:font-semibold w-[100px]" href="/">Servicios</a>
+      <a class="hover:font-semibold w-[100px]" href="/">Proyectos</a>
+    </div>
+
+    <a href="/" class="hover:font-semibold w-[100px] hidden md:block">Contacto</a>
+
+    <button class="md:hidden flex flex-col gap-1" (click)="toggleMenu()" aria-label="Menu">
+      <span class="w-6 h-[2px] bg-whiteColor"></span>
+      <span class="w-6 h-[2px] bg-whiteColor"></span>
+      <span class="w-6 h-[2px] bg-whiteColor"></span>
+    </button>
+  </div>
+</nav>
+@if (isMenuOpen) {
+  <div
+    class="fixed inset-0 bg-black z-50 flex flex-col items-center justify-center text-2xl gap-8 text-white"
+  >
+    <button class="absolute top-6 right-6 text-4xl" (click)="closeMenu()">✕</button>
+
+    <a href="/" (click)="closeMenu()">Nosotros</a>
+    <a href="/" (click)="closeMenu()">Servicios</a>
+    <a href="/" (click)="closeMenu()">Proyectos</a>
+    <a href="/" (click)="closeMenu()">Contacto</a>
+  </div>
+}
