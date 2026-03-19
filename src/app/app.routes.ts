@@ -1,6 +1,7 @@
 import { Routes } from '@angular/router';
 import { HomeComponent } from './features/home/presentation/home/home.component';
 import { LayoutComponent } from './shared/menu/layout/layout.component';
+import { AboutUsComponent } from './features/about-us/presentation/about-us/about-us.component';
 
 export const routes: Routes = [
   {
@@ -10,6 +11,10 @@ export const routes: Routes = [
       {
         path: '',
         component: HomeComponent,
+      },
+      {
+        path: 'about-us',
+        component: AboutUsComponent,
       },
     ],
   },

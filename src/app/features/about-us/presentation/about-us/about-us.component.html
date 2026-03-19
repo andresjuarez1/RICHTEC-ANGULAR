@@ -1,0 +1,92 @@
+<main class="bg-whiteColor mt-20">
+  <section class="px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 flex justify-end items-center py-10">
+    <div class="border-b-2 border-blackColor pb-4 pl-10">
+      <h1 class="text-xl lg:text-2xl xl:text-4xl font-semibold">Conoce más acerca de nosotros</h1>
+    </div>
+  </section>
+  <section
+    class="space-y-6 lg:space-y-18 px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 py-6 md:py-10 lg:py-14"
+  >
+    <div class="flex justify-between items-center">
+      <img src="/assets/images/shared/decoration-left.png" alt="home-img" class="h-10" />
+      <h1
+        class="hover:bg-blackColor hover:text-whiteColor transition-all duration-200 border-2 border-blackColor px-4 py-1 text-lg md:text-xl lg:text-2xl font-semibold"
+      >
+        ¿Quienes somos?
+      </h1>
+      <img src="/assets/images/shared/decoration-right.png" alt="home-img" class="h-10" />
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-2 items-center">
+      <div class="space-y-2">
+        <div class="flex border-b-2 border-blackColor justify-center lg:justify-start">
+          <h1 class="text-xl lg:text-2xl font-semibold py-2 lg:py-4">
+            Un grupo dedicado a la construcción
+          </h1>
+        </div>
+        <div
+          class="flex flex-col gap-2 text-lg text-center lg:text-start xl:max-w-xl justify-center lg:justify-start pb-4 lg:pb-0"
+        >
+          <h2>
+            Somos un grupo de mexicanos empeñados en
+            <span class="text-blueColor font-semibold text-xl lg:text-2xl">
+              completar y construir sueños
+            </span>
+          </h2>
+          <h2>
+            Un grupo de más de
+            <span class="text-blueColor font-semibold text-xl lg:text-2xl">
+              15 personas especializadas
+            </span>
+            en diversas áreas de la construcción para servirte
+          </h2>
+          <h2>
+            Con más de en
+            <span class="text-blueColor font-semibold text-xl lg:text-2xl">
+              20 años de experiencia
+            </span>
+            proyectos en sector público y privado
+          </h2>
+        </div>
+      </div>
+      <div class="grid grid-cols-3 gap-4 items-end">
+        <img
+          src="/assets/images/about-us/about-us-1.png"
+          alt="home-img"
+          class="w-full h-120 object-cover"
+        />
+        <img
+          src="/assets/images/about-us/about-us-2.png"
+          alt="home-img"
+          class="w-full h-120  object-cover"
+        />
+        <img
+          src="/assets/images/about-us/about-us-3.png"
+          alt="home-img"
+          class="w-full h-120 object-cover"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section
+    class="space-y-6 lg:space-y-18 px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 py-6 md:py-10 lg:py-14"
+  >
+    <div class="flex justify-between items-center">
+      <img src="/assets/images/shared/decoration-left.png" alt="home-img" class="h-10" />
+      <h1
+        class="hover:bg-blackColor hover:text-whiteColor transition-all duration-200 border-2 border-blackColor px-4 py-1 text-lg md:text-xl lg:text-2xl font-semibold"
+      >
+        Equipo
+      </h1>
+      <img src="/assets/images/shared/decoration-right.png" alt="home-img" class="h-10" />
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 xl:gap-12 gap-4">
+      @for (member of teamMembers; track member.title) {
+        <div class="flex flex-col gap-2">
+          <img [src]="member.image" [alt]="member.alt" class="h-44 object-cover" />
+          <h2 class="text-lg lg:text-xl font-semibold">{{ member.title }}</h2>
+        </div>
+      }
+    </div>
+  </section>
+</main>
