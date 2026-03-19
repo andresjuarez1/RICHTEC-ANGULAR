@@ -1,4 +1,9 @@
-<nav class="fixed top-0 left-0 right-0 z-50 mt-2 lg:mt-4 text-whiteColor">
+<nav
+  class="fixed top-0 left-0 right-0 z-50 py-2 text-whiteColor transition-colors duration-300"
+  [class.bg-blackColor]="isScrolled"
+  [class.mt-0]="isScrolled"
+  [class.lg:mt-0]="isScrolled"
+>
   <div class="px-4 md:px-8 lg:px-14 xl:px-20 py-4 flex justify-between items-center text-lg">
     <a href="/">
       <img src="/assets/images/navbar/logo.png" alt="Logo" class="h-4 object-contain" />
