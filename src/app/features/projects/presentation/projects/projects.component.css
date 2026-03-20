@@ -1,0 +1,48 @@
+.animate-fade-in {
+  animation: fadeIn 1s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.delay-100 {
+  animation-delay: 0.1s;
+}
+
+.delay-200 {
+  animation-delay: 0.2s;
+}
+
+/* Custom shadow for cards */
+.group:hover .bg-lightGrayColor {
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.tracking-tightest {
+  letter-spacing: -0.05em;
+}
+
+/* Subtle line above images */
+.group .relative::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background-color: #120D4A;
+    z-index: 10;
+    transition: width 0.3s ease;
+}
+
+.group:hover .relative::before {
+    width: 100%;
+}

@@ -1,0 +1,88 @@
+<main class="bg-whiteColor mt-20 min-h-screen">
+  <!-- Hero Section -->
+  <section class="px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 py-16 md:py-24 bg-whiteColor">
+    <div class="flex flex-col md:flex-row items-end justify-between border-b-2 border-blackColor pb-8">
+      <div class="max-w-2xl space-y-4">
+        <h1 class="text-4xl md:text-5xl lg:text-7xl font-semibold tracking-tighter leading-none animate-fade-in uppercase">
+          PORTAFOLIO DE <span class="text-blueColor italic">EXCELENCIA</span>
+        </h1>
+        <p class="text-lg md:text-xl text-gray-600 animate-fade-in delay-100">
+          Explora nuestra selección de proyectos donde la arquitectura se encuentra con la funcionalidad pura.
+        </p>
+      </div>
+      <div class="hidden md:block text-end">
+        <span class="text-sm font-semibold text-gray-400">PROYECTOS RECIENTES</span>
+        <div class="text-2xl font-bold">2021 — 2024</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter / Decoration -->
+  <section class="px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 mb-12 flex justify-center items-center gap-6">
+    <img src="/assets/images/shared/decoration-left.png" alt="decoration" class="h-6" />
+    <h2 class="text-sm font-bold tracking-[0.3em] uppercase opacity-60">Nuestra Trayectoria</h2>
+    <img src="/assets/images/shared/decoration-right.png" alt="decoration" class="h-6" />
+  </section>
+
+  <!-- Gallery Grid -->
+  <section class="px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 pb-20">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-16">
+      @for (project of projects; track project.title) {
+        <div class="group cursor-pointer">
+          <div class="relative aspect-16/10 overflow-hidden mb-6 bg-lightGrayColor">
+            <img 
+              [src]="project.image" 
+              [alt]="project.title" 
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-blackColor/0 group-hover:bg-blackColor/20 transition-colors duration-500"></div>
+            
+            <!-- Index indicator -->
+            <div class="absolute top-6 left-6 text-whiteColor text-xs font-bold tracking-widest opacity-0 group-hover:opacity-100 transition-opacity">
+              {{ $index < 9 ? '0' + ($index + 1) : $index + 1 }}
+            </div>
+          </div>
+          
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center justify-between">
+              <span class="text-blueColor text-xs font-bold uppercase tracking-widest">{{ project.category }}</span>
+              <span class="text-gray-400 text-xs font-bold">{{ project.year }}</span>
+            </div>
+            <h3 class="text-2xl md:text-3xl font-semibold text-blackColor group-hover:text-blueColor transition-colors">
+              {{ project.title }}
+            </h3>
+            <p class="text-gray-500 text-sm font-medium border-t border-blackColor/10 pt-2 mt-2">
+              {{ project.location }}
+            </p>
+          </div>
+        </div>
+      }
+    </div>
+  </section>
+
+  <!-- Decorative Quote -->
+  <section class="bg-blackColor text-whiteColor py-24 px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 text-center relative overflow-hidden">
+    <div class="relative z-10 max-w-4xl mx-auto space-y-8">
+      <h2 class="text-3xl md:text-5xl font-semibold italic leading-tight">
+        "La arquitectura debería hablar de su tiempo y lugar, pero anhelar la atemporalidad." 
+      </h2>
+      <p class="text-blueColor font-bold tracking-widest uppercase text-sm">Frank Gehry</p>
+    </div>
+    
+    <!-- Large background icon -->
+    <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 opacity-5 pointer-events-none">
+       <i class="fas fa-city text-[600px]"></i>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 py-24 bg-whiteColor text-center space-y-8">
+    <h2 class="text-3xl md:text-4xl font-semibold">¿Listo para iniciar su obra?</h2>
+    <p class="max-w-2xl mx-auto text-lg text-gray-600 font-medium">
+      Cada gran estructura comienza con una visión. Hagamos realidad la suya.
+    </p>
+    <button class="bg-blueColor text-whiteColor px-10 py-3 font-semibold text-lg hover:bg-blackColor transition-colors duration-300 shadow-lg uppercase tracking-wider">
+      Solicitar Cotización
+    </button>
+  </section>
+</main>

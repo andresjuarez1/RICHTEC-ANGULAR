@@ -23,6 +23,13 @@ export const routes: Routes = [
             (c) => c.ServicesComponent
           ),
       },
+      {
+        path: 'proyectos',
+        loadComponent: () =>
+          import('./features/projects/presentation/projects/projects.component').then(
+            (c) => c.ProjectsComponent
+          ),
+      },
     ],
   },
 ];
