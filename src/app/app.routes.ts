@@ -16,6 +16,13 @@ export const routes: Routes = [
         path: 'about-us',
         component: AboutUsComponent,
       },
+      {
+        path: 'servicios',
+        loadComponent: () =>
+          import('./features/services/presentation/services/services.component').then(
+            (c) => c.ServicesComponent
+          ),
+      },
     ],
   },
 ];

@@ -81,7 +81,7 @@
       <img src="/assets/images/shared/decoration-right.png" alt="home-img" class="h-10" />
     </div>
     <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 xl:gap-12 gap-4">
-      @for (member of teamMembers; track member.title) {
+      @for (member of teamMembers; track $index) {
         <div class="flex flex-col gap-2">
           <img [src]="member.image" [alt]="member.alt" class="h-44 object-cover" />
           <h2 class="text-lg lg:text-xl font-semibold">{{ member.title }}</h2>

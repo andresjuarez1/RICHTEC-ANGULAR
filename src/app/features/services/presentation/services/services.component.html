@@ -1,0 +1,120 @@
+<main class="bg-whiteColor mt-20">
+  <!-- Hero Section -->
+  <section class="h-[40vh] w-full flex items-center justify-end text-end">
+    <div class="px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 w-full text-blackColor">
+      <h1
+        class="text-4xl md:text-5xl lg:text-5xl font-semibold tracking-wide leading-tight animate-fade-in uppercase"
+      >
+        CONSTRUYENDO IDEAS,<br />
+        <span class="text-blueColor italic">CREANDO ESPACIOS</span>
+      </h1>
+      <p class="mt-2 md:text-lg animate-fade-in max-w-3xl ml-auto">
+        Como Arquitectos y Constructores, diseñamos el puente entre sus sueños y la realidad física,
+        asegurando que cada proyecto sea una obra de funcionalidad y estética.
+      </p>
+    </div>
+  </section>
+
+  <!-- Introduction -->
+  <section class="px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 py-16 md:py-24 bg-whiteColor">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div class="space-y-8">
+        <div class="flex items-center gap-4">
+          <img src="/assets/images/shared/decoration-left.png" alt="decoration" class="h-8" />
+          <h2
+            class="text-lg font-semibold border-2 border-blackColor px-4 py-1 hover:bg-blackColor hover:text-whiteColor transition-all cursor-default"
+          >
+            Nuestra Filosofía
+          </h2>
+        </div>
+        <div class="border-l-4 border-blueColor pl-6 py-2">
+          <h1 class="text-3xl lg:text-4xl font-semibold leading-tight text-blackColor">
+            Maximizamos el valor de su
+            <span class="text-blueColor underline decoration-2 underline-offset-8"
+              >Proyecto de Construcción</span
+            >
+          </h1>
+        </div>
+        <p class="text-lg text-gray-700 leading-relaxed">
+          En Richtec, entendemos que un edificio no es solo una estructura, sino un espacio para la
+          vida. Nuestras soluciones están diseñadas para ser sostenibles, eficientes y, sobre todo,
+          alineadas con las necesidades únicas de cada cliente.
+        </p>
+      </div>
+      <div class="relative group">
+        <img
+          src="/assets/images/services/mission-img.png"
+          alt="Architectural Design"
+          class="w-full h-[400px] object-cover grayscale-50 group-hover:grayscale-0 transition-all duration-500 shadow-2xl"
+        />
+        <div
+          class="absolute -bottom-6 -right-6 h-48 w-48 bg-blueColor/10 -z-10 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform"
+        ></div>
+        <div
+          class="absolute -top-6 -left-6 h-48 w-48 border-2 border-blackColor -z-10 group-hover:-translate-x-2 group-hover:-translate-y-2 transition-transform"
+        ></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section
+    class="bg-lightGrayColor py-20 px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 relative overflow-hidden"
+  >
+    <div class="flex justify-between items-center mb-16">
+      <img src="/assets/images/shared/decoration-left.png" alt="decoration" class="h-10" />
+      <h1
+        class="hover:bg-blackColor hover:text-whiteColor transition-all duration-200 border-2 border-blackColor px-4 py-1 text-lg md:text-xl lg:text-2xl font-semibold"
+      >
+        Nuestros Servicios
+      </h1>
+      <img src="/assets/images/shared/decoration-right.png" alt="decoration" class="h-10" />
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 relative z-10">
+      @for (service of services; track $index) {
+        <div
+          class="bg-whiteColor group p-8 flex flex-col gap-6 hover:translate-y-[-10px] transition-all duration-300 border-b-4 border-transparent hover:border-blueColor shadow-sm hover:shadow-xl"
+        >
+          <div
+            class="h-16 w-16 bg-lightGrayColor flex items-center justify-center group-hover:bg-blueColor transition-colors duration-300"
+          >
+            <i [class]="service.icon + ' text-2xl group-hover:text-whiteColor text-blueColor'"></i>
+          </div>
+          <h3
+            class="text-xl font-bold text-blackColor group-hover:text-blueColor transition-colors"
+          >
+            {{ service.title }}
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            {{ service.description }}
+          </p>
+          <div
+            class="mt-auto pt-4 flex items-center text-blueColor font-semibold cursor-pointer group-hover:gap-4 gap-2 transition-all"
+          >
+            Ver más <i class="fas fa-chevron-right text-sm"></i>
+          </div>
+        </div>
+      }
+    </div>
+
+    <div class="absolute top-0 right-0 opacity-5 -translate-y-1/2 translate-x-1/2">
+      <i class="fas fa-drafting-compass text-[400px]"></i>
+    </div>
+  </section>
+
+  <section
+    class="text-blackColor px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 py-24 bg-whiteColor text-center space-y-8"
+  >
+    <h2 class="text-3xl md:text-4xl font-semibold">¿Tienes un proyecto en mente?</h2>
+    <p class="max-w-2xl mx-auto text-lg">
+      Nos encantaría escuchar su idea. Nuestra experiencia de 20 años en el ramo de la construcción
+      respalda cada decisión creativa y estructural.
+    </p>
+    <button
+      class="bg-blueColor text-whiteColor px-10 py-3 font-semibold text-lg hover:bg-blackColor transition-colors duration-300 shadow-lg"
+    >
+      Hablemos de su Proyecto
+    </button>
+  </section>
+</main>
