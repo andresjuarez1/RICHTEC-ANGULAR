@@ -1,0 +1,43 @@
+.animate-fade-in {
+  animation: fadeIn 1s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.delay-100 {
+  animation-delay: 0.1s;
+}
+
+/* Custom form styles */
+input:focus ~ label,
+input:not(:placeholder-shown) ~ label {
+  color: #120d4a;
+}
+
+textarea:focus,
+input:focus {
+  background-color: rgba(18, 13, 74, 0.01);
+}
+
+/* Group hover animations */
+.group:hover .h-14 {
+  transform: scale(1.05);
+}
+
+/* Background z-index adjustments */
+.-z-\[-1\] {
+  z-index: 1;
+}
+
+.z-10 {
+  z-index: 10;
+}

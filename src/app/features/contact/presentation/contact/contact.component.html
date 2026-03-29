@@ -1,0 +1,184 @@
+<main class="bg-whiteColor mt-20 min-h-screen">
+  <!-- Hero Section -->
+  <section class="px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 py-16 md:py-24 bg-whiteColor">
+    <div
+      class="flex flex-col md:flex-row items-end justify-between border-b-2 border-blackColor pb-8"
+    >
+      <div class="max-w-3xl space-y-4">
+        <h1
+          class="text-4xl md:text-5xl lg:text-7xl font-semibold tracking-tighter leading-none animate-fade-in uppercase"
+        >
+          HABLEMOS DE SU <span class="text-blueColor italic">PROYECTO</span>
+        </h1>
+        <p class="text-lg md:text-xl text-gray-600 animate-fade-in delay-100">
+          Transformamos ideas en estructuras reales. Inicie la suya hoy mismo.
+        </p>
+      </div>
+      <div class="hidden md:block text-end">
+        <span class="text-sm font-semibold text-gray-400">DISPONIBLES</span>
+        <div class="text-2xl font-bold">Los 365 días del año</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Grid -->
+  <section class="px-2 sm:px-4 md:px-8 lg:px-14 xl:px-20 py-12 md:py-20 lg:py-24">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+      <!-- Left Info -->
+      <div class="space-y-12">
+        <div class="space-y-6">
+          <h2 class="text-3xl font-bold text-blackColor tracking-tight">Información de Contacto</h2>
+          <p class="text-lg text-gray-600 max-w-md">
+            Estamos listos para escucharte. Ya sea una consulta técnica o el inicio de una gran
+            obra, estamos aquí para asesorarte.
+          </p>
+        </div>
+
+        <div class="space-y-8">
+          <div class="flex items-start gap-6 group hover:translate-x-2 transition-transform">
+            <div
+              class="h-14 w-14 bg-lightGrayColor flex items-center justify-center group-hover:bg-blueColor transition-colors"
+            >
+              <i class="fas fa-phone-alt text-xl group-hover:text-whiteColor text-blueColor"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1">Teléfono</p>
+              <a href="tel:+529611731564" class="text-xl font-semibold hover:text-blueColor italic"
+                >+52 961 173 1564</a
+              >
+            </div>
+          </div>
+
+          <div class="flex items-start gap-6 group hover:translate-x-2 transition-transform">
+            <div
+              class="h-14 w-14 bg-lightGrayColor flex items-center justify-center group-hover:bg-blueColor transition-colors"
+            >
+              <i class="fas fa-envelope text-xl group-hover:text-whiteColor text-blueColor"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1">Email</p>
+              <a
+                href="mailto:hola@richtec.mx"
+                class="text-xl font-semibold hover:text-blueColor italic underline decoration-blueColor/30"
+                >hola@richtec.mx</a
+              >
+            </div>
+          </div>
+
+          <div class="flex items-start gap-6 group hover:translate-x-2 transition-transform">
+            <div
+              class="h-14 w-14 bg-lightGrayColor flex items-center justify-center group-hover:bg-blueColor transition-colors"
+            >
+              <i class="fab fa-whatsapp text-2xl group-hover:text-whiteColor text-blueColor"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-1">WhatsApp</p>
+              <a href="#" class="text-xl font-semibold hover:text-blueColor italic"
+                >WhatsApp Business</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="flex gap-6 border-t border-blackColor/10 pt-10">
+          <a
+            href="#"
+            class="h-10 w-10 border border-blackColor/20 flex items-center justify-center hover:bg-blackColor hover:text-whiteColor transition-all"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a
+            href="#"
+            class="h-10 w-10 border border-blackColor/20 flex items-center justify-center hover:bg-blackColor hover:text-whiteColor transition-all"
+          >
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a
+            href="#"
+            class="h-10 w-10 border border-blackColor/20 flex items-center justify-center hover:bg-blackColor hover:text-whiteColor transition-all"
+          >
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="bg-gray-50 p-8 md:p-12 relative z-10 border-b-8 border-blueColor shadow-2xl">
+          <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" class="space-y-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div class="flex flex-col gap-2">
+                <label for="name" class="text-sm font-bold tracking-widest uppercase"
+                  >Nombre Completo</label
+                >
+                <input
+                  id="name"
+                  type="text"
+                  formControlName="name"
+                  class="bg-transparent border-b-2 border-blackColor py-2 focus:outline-none focus:border-blueColor transition-colors placeholder:text-gray-300"
+                  placeholder="Escriba su nombre..."
+                />
+              </div>
+              <div class="flex flex-col gap-2">
+                <label for="email" class="text-sm font-bold tracking-widest uppercase"
+                  >Correo Electrónico</label
+                >
+                <input
+                  id="email"
+                  type="email"
+                  formControlName="email"
+                  class="bg-transparent border-b-2 border-blackColor py-2 focus:outline-none focus:border-blueColor transition-colors placeholder:text-gray-300"
+                  placeholder="email@ejemplo.com"
+                />
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <label for="subject" class="text-sm font-bold tracking-widest uppercase"
+                >Asunto / Servicio de Interés</label
+              >
+              <input
+                id="subject"
+                type="text"
+                formControlName="subject"
+                class="bg-transparent border-b-2 border-blackColor py-2 focus:outline-none focus:border-blueColor transition-colors placeholder:text-gray-300"
+                placeholder="Ej. Residencia, Remodelación..."
+              />
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <label for="message" class="text-sm font-bold tracking-widest uppercase"
+                >Su Mensaje o Ideas</label
+              >
+              <textarea
+                id="message"
+                formControlName="message"
+                rows="4"
+                class="bg-transparent border-b-2 border-blackColor py-2 focus:outline-none focus:border-blueColor transition-colors resize-none placeholder:text-gray-300"
+                placeholder="Cuéntanos más sobre tu visión..."
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              [disabled]="contactForm.invalid"
+              class="w-full bg-blueColor text-whiteColor py-4 font-bold tracking-[0.2em] uppercase hover:bg-blackColor transition-colors shadow-lg disabled:opacity-50 disabled:cursor-not-allowed"
+            >
+              Enviar Mensaje
+            </button>
+          </form>
+        </div>
+
+        <div
+          class="absolute -top-6 -right-6 h-48 w-48 border-4 border-lightGrayColor -z-[-1] pointer-events-none"
+        ></div>
+        <div
+          class="absolute -bottom-6 -left-6 h-24 w-full bg-blueColor/5 -z-[-1] pointer-events-none"
+        ></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="flex justify-center items-center py-20 opacity-5 select-none pointer-events-none">
+    <i class="fas fa-paper-plane text-[300px]"></i>
+  </div>
+</main>

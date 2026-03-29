@@ -30,6 +30,13 @@ export const routes: Routes = [
             (c) => c.ProjectsComponent
           ),
       },
+      {
+        path: 'contacto',
+        loadComponent: () =>
+          import('./features/contact/presentation/contact/contact.component').then(
+            (c) => c.ContactComponent
+          ),
+      },
     ],
   },
 ];
